@@ -499,6 +499,73 @@ button {
   color: var(--sc-muted);
 }
 
+/* DEKFIT FLAGSHIP THEME (WARM STAR CANVAS) */
+.flagship-dekfit {
+  --sc-bg: #FAF5EE;
+  --sc-surface: #FFFFFF;
+  --sc-ink: #22252A;
+  --sc-muted: #5A6270;
+  --sc-border: #E6E0D6;
+  --sc-emerald: #2BB39B;
+  --sc-emerald-ink: #FFFFFF;
+}
+
+.flagship-dekfit .swatch-inline i {
+  border-color: rgba(34, 37, 42, 0.16);
+}
+
+.flagship-dekfit .stage-tab:hover {
+  border-color: #2BB39B;
+}
+
+.flagship-dekfit .stage-tab.is-active {
+  background: #22252A;
+  border-color: #22252A;
+  color: #FBB92A;
+}
+
+.flagship-dekfit .stage-frame img {
+  background: #FAF5EE;
+}
+
+.flagship-dekfit .btn-dekfit-primary {
+  background: #2BB39B;
+  color: #FFFFFF;
+  border: 1px solid #2BB39B;
+}
+
+.flagship-dekfit .btn-dekfit-primary:hover {
+  background: #1D8674;
+  border-color: #1D8674;
+}
+
+.flagship-dekfit .btn-dekfit-outline {
+  background: transparent;
+  color: #22252A;
+  border: 1px solid #22252A;
+}
+
+.flagship-dekfit .btn-dekfit-outline:hover {
+  background: #22252A;
+  color: #FFFFFF;
+}
+
+.manual-strip-8 {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+  .manual-strip-8 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .manual-strip-8 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* SELECTED WORKS */
 .works-section {
   padding-block: clamp(4rem, 7vw, 6.5rem);

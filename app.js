@@ -94,7 +94,7 @@ const PROJECTS = {
 };
 
 // SlipClean interactive stage tabs
-const scTabs = document.querySelectorAll('.stage-tab');
+const scTabs = document.querySelectorAll('#slipclean .stage-tab');
 const scMainImg = document.getElementById('slipclean-main-img');
 const scCaption = document.getElementById('slipclean-caption');
 
@@ -109,6 +109,25 @@ scTabs.forEach((tab) => {
     scMainImg.src = tab.dataset.scImg;
     scMainImg.alt = tab.textContent.trim();
     scCaption.textContent = tab.dataset.scCaption;
+  });
+});
+
+// DekFit interactive stage tabs
+const dfTabs = document.querySelectorAll('#dekfit .dekfit-stage-tab');
+const dfMainImg = document.getElementById('dekfit-main-img');
+const dfCaption = document.getElementById('dekfit-caption');
+
+dfTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    dfTabs.forEach((t) => {
+      t.classList.remove('is-active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    tab.classList.add('is-active');
+    tab.setAttribute('aria-selected', 'true');
+    dfMainImg.src = tab.dataset.dfImg;
+    dfMainImg.alt = tab.textContent.trim();
+    dfCaption.textContent = tab.dataset.dfCaption;
   });
 });
 
