@@ -15,6 +15,20 @@ const PROJECTS = {
       { src: 'assets/pages/p37.jpg', caption: '10 / Production Kit & Developer Handoff — 7 vector masters, Flutter launcher icon config, and Dart theme tokens.' }
     ]
   },
+  dekfit: {
+    client: 'DekFit — Youth Athlete Nutrition (2026)',
+    title: 'Brand Guideline, Design System & Web/App UI (Full 8-Page Deck)',
+    slides: [
+      { src: 'assets/dekfit/01_Cover.jpg', caption: '01 / Cover — DekFit Brand Guideline & Web Portfolio v2.0 for Youth Athlete Nutrition (ages 7–20).' },
+      { src: 'assets/dekfit/02_Brand_Concept.jpg', caption: '02 / Brand Concept — Positioning, 4 age segments (7–10, 11–13, 14–16, 17–20 yrs), and Pediatric Safety Lock (Deficit OFF, No Caffeine).' },
+      { src: 'assets/dekfit/03_Logo_System.jpg', caption: '03 / Logo System — Primary horizontal lockup, clear space rules (1x yellow head circle), colorway matrix, and misuse prevention.' },
+      { src: 'assets/dekfit/04_Color_Palette.jpg', caption: '04 / Color System — Approved Phase 4 palette (GRASS, SUN, SKY, CRAYON, CANDY, STAR, Charcoal), 60-30-10 rule, and WCAG 2.1 matrix.' },
+      { src: 'assets/dekfit/05_Typography.jpg', caption: '05 / Typography — Bilingual pairing of Kanit (Display) and IBM Plex Sans Thai (Body) with Thai line-height rules.' },
+      { src: 'assets/dekfit/06_Web_UI_Components.jpg', caption: '06 / Web UI Kit — 272px Charcoal sidebar shell, spacing/radius tokens, training mode switcher, tracker bars, and recipe card.' },
+      { src: 'assets/dekfit/07_Web_Mockup_Showcase.jpg', caption: '07 / Web & App Mockup — Live desktop web app (1440×900) paired with custom native mobile app UI concept.' },
+      { src: 'assets/dekfit/08_Features_And_Handoff.jpg', caption: '08 / Features & Summary — Goal-based monthly meal planner, 100 Thai sports recipes explorer, CSS tokens, and project summary.' }
+    ]
+  },
   'kerry-me': {
     client: 'Kerry Express Thailand',
     title: 'Kerry Me Employee Super-App — UI Design & Launch Campaign',
